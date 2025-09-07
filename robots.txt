@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://bic-lighters.munchmakers.com/sitemap.xml
+
+# Allow legal pages
+Allow: /privacy-policy.html
+Allow: /terms-of-service.html
+Allow: /refund-policy.html
+
+# Crawl delay for respectful crawling
+Crawl-delay: 1
